@@ -4321,6 +4321,14 @@ export const products = [
     image: "https://m.media-amazon.com/images/I/513yy77woDL._AC_SX522_.jpg"
   },
   {
+    name: "Age-R Glutathione Glow Capsule 50ml",
+    brand: "Medicube",
+    gender: "Creme Facial",
+    category: "selfcare",
+    priceUSD: 20,
+    image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71m+KzE-kRL._AC_SL1500_.jpg"
+  },
+  {
     name: "Azelaic Acid Exosome Shot 7500 30ml",
     brand: "Medicube",
     gender: "Serum Facial",
@@ -4335,6 +4343,14 @@ export const products = [
     category: "selfcare",
     priceUSD: 23,
     image: "https://m.media-amazon.com/images/I/61uDHmtjl2L._AC_SX522_.jpg"
+  },
+  {
+    name: "Collagen Glow Booster 15ml",
+    brand: "Medicube",
+    gender: "Sérum Facial",
+    category: "selfcare",
+    priceUSD: 15,
+    image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51wb6gg04rL._AC_SL1500_.jpg"
   },
   {
     name: "Collagen Jelly Cream 110ml",
@@ -4359,6 +4375,14 @@ export const products = [
     category: "selfcare",
     priceUSD: 5,
     image: "https://epocacosmeticos.vteximg.com.br/arquivos/ids/1184785-450-450/17610801150086.jpg?v=638977815213300000"
+  },
+  {
+    name: "Deep Vita C Capsule 30ml",
+    brand: "Medicube",
+    gender: "Sérum",
+    category: "selfcare",
+    priceUSD: 17,
+    image: "https://m.media-amazon.com/images/I/71HHhek9xsL._AC_AIweblab1392912,T2_FMavif_SF679,679_PQ70_.jpg?aicid=detailPage-mediaBlock"
   },
   {
     name: "Deep Vita C Capsule Cream 55g",
@@ -4439,6 +4463,14 @@ export const products = [
     category: "selfcare",
     priceUSD: 14,
     image: "https://m.media-amazon.com/images/I/61FT5YE-+lL._AC_SX522_.jpg"
+  },
+  {
+    name: "PDRN Collagen Gua Sha Neck Wrinkle 90g",
+    brand: "Medicube",
+    gender: "Creme Facial",
+    category: "selfcare",
+    priceUSD: 35,
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_929491-MLA116082683271_082026-F.webp"
   },
   {
     name: "PDRN Pink Cica Soothing Toner 250ml",
@@ -4529,6 +4561,30 @@ export const products = [
     image: "https://m.media-amazon.com/images/I/71xcmJzh5SL._AC_SX522_.jpg"
   },
   {
+    name: "Rosemary PDRN 400ml",
+    brand: "Medicube",
+    gender: "Shampoo",
+    category: "selfcare",
+    priceUSD: 20,
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_803295-MLB109711166836_042026-F-shampoo-medicube-rosemary-pdrn-400ml--fortalecedor-e-volumi.webp"
+  },
+  {
+    name: "Rosemary PDRN 250ml",
+    brand: "Medicube",
+    gender: "Condicionador",
+    category: "selfcare",
+    priceUSD: 15,
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_769394-MLB118554464979_102026-F.webp"
+  },
+  {
+    name: "Rosemary PDRN Damage Care 200ml",
+    brand: "Medicube",
+    gender: "Máscara Capilar",
+    category: "selfcare",
+    priceUSD: 19,
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_767071-MLB116841080254_092026-F.webp"
+  },
+  {
     name: "Triple Collagen Toner 140ml",
     brand: "Medicube",
     gender: "Tônico Facial",
@@ -4543,6 +4599,14 @@ export const products = [
     category: "selfcare",
     priceUSD: 21,
     image: "https://m.media-amazon.com/images/I/61qcv-tUtDL._AC_SX522_.jpg"
+  },
+  {
+    name: "Triple Collagen 55ml",
+    brand: "Medicube",
+    gender: "Sérum Facial",
+    category: "selfcare",
+    priceUSD: 15,
+    image: "https://m.media-amazon.com/images/I/51bRYYpdSIL._AC_AIweblab1392912,T2_FMavif_SF679,679_PQ70_.jpg?aicid=detailPage-mediaBlock"
   },
   {
     name: "TXA Niacinamide 15 30ml",
