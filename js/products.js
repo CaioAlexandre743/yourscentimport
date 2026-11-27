@@ -38,7 +38,15 @@ export const products = [
     category: "perfume",
     priceUSD: 60,
     image: "https://www.lattafa-usa.com/cdn/shop/files/Afeef-1.png?v=1747414788&width=810"
-  },  
+  }, 
+  {
+    name: "Ana Abiyedh Passion Eau de Parfum 60ml",
+    brand: "Lattafa",
+    gender: "feminino",
+    category: "perfume",
+    priceUSD: 20,
+    image: "https://rebaj.vtexassets.com/arquivos/ids/156512-752-auto/349723-ana-abiyedh-passion-eau-de-parfum-perfume-lattafa-feminino-art-1.png?v=639216378079200000&quality=8"
+  }, 
   {
     name: "Al Noble Ameer 100ml",
     brand: "Lattafa",
@@ -838,7 +846,15 @@ export const products = [
     category: "perfume",
     priceUSD: 25,
     image: "https://www.alwataniah.com/cdn/shop/files/02_a9c3573f-c332-487c-8b77-b423e8f59ddf.png?v=1764414364&width=600"
-  }, 
+  },
+  {
+    name: "Sabah Al Ward Pearl 100ml",
+    brand: "Al Wataniah",
+    gender: "feminino",
+    category: "perfume",
+    priceUSD: 36,
+    image: "https://www.alwataniah.com/cdn/shop/files/13.jpg?v=1795603757&width=600"
+  },
   {
     name: "Shagaf Al Ward 100ml",
     brand: "Al Wataniah",
@@ -846,6 +862,14 @@ export const products = [
     category: "perfume",
     priceUSD: 19,
     image: "https://www.alwataniah.com/cdn/shop/files/shagaf-al-ward.png?v=1759755041&width=600"
+  },
+  {
+    name: "Shagaf Al Ward Gardenia 100ml",
+    brand: "Al Wataniah",
+    gender: "feminino",
+    category: "perfume",
+    priceUSD: 32,
+    image: "https://www.alwataniah.com/cdn/shop/files/5_c18f028d-b71c-4a35-88ae-380b26320cce.png?v=1778761559&width=600"
   },
   {
     name: "Watani Purple Eau de Parfum 100ml",
@@ -4309,7 +4333,7 @@ export const products = [
     brand: "Medicube",
     gender: "Rejuvenescedor Facial",
     category: "selfcare",
-    priceUSD: 155,
+    priceUSD: 150,
     image: "https://m.media-amazon.com/images/I/61kpEoE3+bL._AC_SX679_.jpg"
   },
   {
@@ -4317,7 +4341,7 @@ export const products = [
     brand: "Medicube",
     gender: "Rejuvenescedor Facial",
     category: "selfcare",
-    priceUSD: 95,
+    priceUSD: 90,
     image: "https://m.media-amazon.com/images/I/513yy77woDL._AC_SX522_.jpg"
   },
   {

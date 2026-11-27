@@ -43,23 +43,37 @@ modal.addEventListener('click', (e) => {
 // ======================================
 
 window.filterProducts = function(filter) {
-  currentCategory = filter;
+    currentCategory = filter;
 
-  document.querySelectorAll('.category-filters button')
-    .forEach(button => button.classList.remove('active'));
+    // Limpa todas as marcas selecionadas
+    clearBrandFilters();
 
-  const activeButton = Array.from(
+    // Atualiza botão ativo da categoria
     document.querySelectorAll('.category-filters button')
-  ).find(button =>
-    button.getAttribute('onclick') === `filterProducts('${filter}')`
-  );
+        .forEach(button => button.classList.remove('active'));
 
-  if (activeButton) {
-    activeButton.classList.add('active');
-  }
+    const activeButton = Array.from(
+        document.querySelectorAll('.category-filters button')
+    ).find(button =>
+        button.getAttribute('onclick') === `filterProducts('${filter}')`
+    );
 
-  applyFilters();
+    if (activeButton) {
+        activeButton.classList.add('active');
+    }
+
+    applyFilters();
 };
+
+function clearBrandFilters() {
+
+    document.querySelectorAll(
+        '#dropdown-marcas input[type="checkbox"]'
+    ).forEach(cb => {
+        cb.checked = false;
+    });
+
+}
 
 function getSelectedBrands() {
   const checkboxes = document.querySelectorAll(
@@ -90,7 +104,6 @@ function applyFilters() {
     return matchesCategory && matchesBrand;
   });
 
-  // Sempre retorna à primeira página ao filtrar
   currentPage = 1;
 
   renderProducts();
