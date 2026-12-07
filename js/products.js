@@ -4357,7 +4357,7 @@ export const products = [
     brand: "Medicube",
     gender: "Serum Facial",
     category: "selfcare",
-    priceUSD: 24,
+    priceUSD: 22,
     image: "https://m.media-amazon.com/images/I/71DWV7A9oIL._AC_SX522_.jpg"
   },
   {
