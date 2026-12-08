@@ -888,6 +888,14 @@ export const products = [
     image: "https://armaf.com/cdn/shop/files/35721_6.png?v=1767893940&width=600"
   },
   {
+    name: "Club de Nuit Imperiale Eau de Parfum 105ml",
+    brand: "ARMAF",
+    gender: "feminino",
+    category: "perfume",
+    priceUSD: 35,
+    image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51F20wgSEwL._AC_SL1500_.jpg"
+  },
+  {
     name: "Club de Nuit Intense Man Eau de Toilette 105ml",
     brand: "ARMAF",
     gender: "masculino",
@@ -1349,7 +1357,7 @@ export const products = [
     gender: "masculino",
     category: "perfume",
     priceUSD: 80,
-    image: "https://medias.carolinaherrera.com/cdn-cgi/image/width=600%2Cfit=contain%2Cquality=90%2Cformat=auto/medias/sys_master/images/h9f/h8e/10776003149854/10776003084318/10776003084318.jpg"
+    image: "https://medias.carolinaherrera.com/cdn-cgi/image/width=1000%2Cfit=contain%2Cquality=90%2Cformat=auto/medias/sys_master/images/h86/he6/11048979071006/11048979005470/11048979005470.jpg"
   },
   {
     name: "212 Men Sexy Eau de Parfum 100ml",
@@ -1373,7 +1381,7 @@ export const products = [
     gender: "masculino",
     category: "perfume",
     priceUSD: 60,
-    image: "https://medias.carolinaherrera.com/cdn-cgi/image/width=600,quality=90,format=auto,fit=contain/medias/sys_master/images/h9c/h30/10773098070046/10773098004510/10773098004510.jpg"
+    image: "https://medias.carolinaherrera.com/cdn-cgi/image/width=1000%2Cfit=contain%2Cquality=90%2Cformat=auto/medias/sys_master/images/h96/h5a/11048984084510/11048984018974/11048984018974.jpg"
   },
   {
     name: "212 Vip Black Elixir Eau de Parfum 100ml",
