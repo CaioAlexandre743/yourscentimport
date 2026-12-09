@@ -3825,6 +3825,14 @@ export const products = [
     image: "https://www.yslbeauty.com.br/dw/image/v2/AAFM_PRD/on/demandware.static/-/Sites-ysl-master-catalog/pt_BR/dw326f3bcd/pdp/YSLBWW-50194YSL/ysl_fragrance_kouros-edt_3365440003866_packshot_100ml.jpg?sw=720&sh=720&sm=cut&sfrm=png&q=85"
   },
   {
+    name: "La Nuit L'Homme Eau de Toilette 100ml",
+    brand: "Yves Saint Laurent",
+    gender: "masculino",
+    category: "perfume",
+    priceUSD: 75,
+    image: "https://static.sweetcare.pt/img/prd/488/v-638200527138226881/yves-saint-laurent-008921ys_03.webp"
+  },
+  {
     name: "Libre Eau de Toilette 90ml",
     brand: "Yves Saint Laurent",
     gender: "feminino",
