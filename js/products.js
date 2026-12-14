@@ -532,7 +532,7 @@ export const products = [
     brand: "Lattafa",
     gender: "unissex",
     category: "perfume",
-    priceUSD: 33,
+    priceUSD: 37,
     image: "https://www.lattafa-usa.com/cdn/shop/files/Musamam-White-1.png?v=1747416325&width=810"
   },
   {
@@ -988,7 +988,7 @@ export const products = [
     brand: "ARMAF",
     gender: "feminino",
     category: "perfume",
-    priceUSD: 42,
+    priceUSD: 45,
     image: "https://armaf.com/cdn/shop/files/armafinfinityw.png?v=1744392202&width=600"
   },
   {
@@ -2404,7 +2404,7 @@ export const products = [
     brand: "Lancôme",
     gender: "feminino",
     category: "perfume",
-    priceUSD: 80,
+    priceUSD: 82,
     image: "https://www.lancome.com.br/dw/image/v2/AAFM_PRD/on/demandware.static/-/Sites-lancome-latam-master-catalog/pt_BR/dw382de1a9/images/fragance/LVEB/LABR00027-LAC/3605533286555.03.jpg?sw=258&sh=258&sm=cut&sfrm=jpg&q=70"
   },
   {
@@ -4161,12 +4161,28 @@ export const products = [
     image: "https://m.media-amazon.com/images/I/51cnLgl4AFL._AC_SX522_.jpg"
   },
   {
+    name: "147 Barrier 50ml",
+    brand: "DR. Althea",
+    gender: "Creme Facial",
+    category: "selfcare",
+    priceUSD: 23,
+    image: "https://m.media-amazon.com/images/I/51NgvAwhjpL._AC_AIweblab1392912,T2_FMavif_SF679,679_PQ70_.jpg?aicid=detailPage-mediaBlock"
+  },
+  {
     name: "345 Relief 50ml",
     brand: "DR. Althea",
     gender: "Creme Hidratante",
     category: "selfcare",
     priceUSD: 28,
     image: "https://m.media-amazon.com/images/I/51s-VSQRJvL._AC_SX522_.jpg"
+  },
+  {
+    name: "PDRN Reju 5000 20g",
+    brand: "DR. Althea",
+    gender: "Creme Hidratante",
+    category: "selfcare",
+    priceUSD: 28,
+    image: "https://m.media-amazon.com/images/I/51z+wrmHa4L._AC_AIweblab1392912,T2_SF1358,1358_PQ60_.jpg?aicid=detailPage-mediaBlock"
   },
   {
     name: "CER-100 Collagen Ceramide Coating Protein 100ml",
@@ -4285,7 +4301,7 @@ export const products = [
     brand: "Joico",
     gender: "Shampoo",
     category: "selfcare",
-    priceUSD: 15,
+    priceUSD: 16,
     image: "https://epocacosmeticos.vteximg.com.br/arquivos/ids/405774-450-450/joico-moisture-recovery-shampoo-hidratante.jpg?v=637376976061700000"
   },
   {
@@ -4293,7 +4309,7 @@ export const products = [
     brand: "Joico",
     gender: "Condicionador",
     category: "selfcare",
-    priceUSD: 16,
+    priceUSD: 17,
     image: "https://http2.mlstatic.com/D_NQ_NP_2X_857471-MLB92795640660_092025-F-joico-moisture-recovery-smart-release-condicionador-250ml.webp"
   },
   {
@@ -4533,7 +4549,7 @@ export const products = [
     brand: "Medicube",
     gender: "Creme Hidratante Facial",
     category: "selfcare",
-    priceUSD: 20,
+    priceUSD: 23,
     image: "https://m.media-amazon.com/images/I/611FUTyHdCL._AC_SX522_.jpg"
   },
   {
