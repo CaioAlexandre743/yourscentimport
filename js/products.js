@@ -4333,7 +4333,7 @@ export const products = [
     brand: "Lilyeve",
     gender: "Tratamento Capilar",
     category: "selfcare",
-    priceUSD: 20,
+    priceUSD: 18,
     image: "https://epocacosmeticos.vteximg.com.br/arquivos/ids/2363407-450-450/8809964311694--2.jpg?v=639166180863930000"
   },
   {
@@ -4341,7 +4341,7 @@ export const products = [
     brand: "Lilyeve",
     gender: "Tratamento Capilar",
     category: "selfcare",
-    priceUSD: 24,
+    priceUSD: 19,
     image: "https://m.media-amazon.com/images/I/518v56fAvDL._AC_SY741_.jpg"
   },
   {
@@ -4349,8 +4349,8 @@ export const products = [
     brand: "Lilyeve",
     gender: "Tratamento Capilar",
     category: "selfcare",
-    priceUSD: 25,
-    image: "https://http2.mlstatic.com/D_NQ_NP_2X_741728-MLB117469506427_092026-F-serum-capilar-lilyeve-grow-turn-exosome-prime-antiqueda.webp"
+    priceUSD: 22,
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_940841-MLB114246427741_072026-F-lilyeve-grow-turn-exosome-brush-ampoule-100ml.webp"
   },
   {
     name: "Grow Turn Pink Collagen Capsule Ampoule 100ml",
