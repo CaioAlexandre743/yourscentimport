@@ -4329,6 +4329,14 @@ export const products = [
     image: "https://m.media-amazon.com/images/I/61QvNovBloL._AC_SX522_.jpg"
   },
   {
+    name: "Grow Turn Cica PDRN Brush Ampoule 100ml",
+    brand: "Lilyeve",
+    gender: "Tratamento Capilar",
+    category: "selfcare",
+    priceUSD: 20,
+    image: "https://epocacosmeticos.vteximg.com.br/arquivos/ids/2363407-450-450/8809964311694--2.jpg?v=639166180863930000"
+  },
+  {
     name: "Grow Turn Exosome Brush Ampoule 100ml",
     brand: "Lilyeve",
     gender: "Tratamento Capilar",
@@ -4351,14 +4359,6 @@ export const products = [
     category: "selfcare",
     priceUSD: 30,
     image: "https://http2.mlstatic.com/D_NQ_NP_2X_938112-MLB118957162101_102026-F.webp"
-  },
-  {
-    name: "Scalp Turn Cica PDRN Brush Ampoule 100ml",
-    brand: "Lilyeve",
-    gender: "Tratamento Capilar",
-    category: "selfcare",
-    priceUSD: 20,
-    image: "https://epocacosmeticos.vteximg.com.br/arquivos/ids/2363407-450-450/8809964311694--2.jpg?v=639166180863930000"
   },
   {
     name: "Scalp Turn Cica PDRN Deep Clean 500ml",
