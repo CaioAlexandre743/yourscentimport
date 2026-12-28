@@ -4334,7 +4334,7 @@ export const products = [
     gender: "Tratamento Capilar",
     category: "selfcare",
     priceUSD: 19,
-    image: "https://m.media-amazon.com/images/I/518v56fAvDL._AC_SY741_.jpg"
+    image: "https://www.lilyeveus.com/cdn/shop/files/lvp261224_GTS_Thumbnail.jpg?v=1798102420&width=1440"
   },
   {
     name: "Grow Turn Exosome Brush Ampoule Prime 100ml",
@@ -4342,7 +4342,7 @@ export const products = [
     gender: "Tratamento Capilar",
     category: "selfcare",
     priceUSD: 22,
-    image: "https://http2.mlstatic.com/D_NQ_NP_2X_940841-MLB114246427741_072026-F-lilyeve-grow-turn-exosome-brush-ampoule-100ml.webp"
+    image: "https://www.lilyeveus.com/cdn/shop/files/Growturn_ampoule_prime_v2.jpg?v=1797235990&width=1440"
   },
   {
     name: "Grow Turn Pink Collagen Capsule Ampoule 100ml",
@@ -4350,7 +4350,7 @@ export const products = [
     gender: "Tratamento Capilar",
     category: "selfcare",
     priceUSD: 30,
-    image: "https://http2.mlstatic.com/D_NQ_NP_2X_938112-MLB118957162101_102026-F.webp"
+    image: "https://www.lilyeveus.com/cdn/shop/files/Growturn_Pink_Capsule_Serum_v2_1.jpg?v=1798014619&width=1440"
   },
   {
     name: "Scalp Turn Cica PDRN Brush Ampoule 100ml",
@@ -4358,7 +4358,7 @@ export const products = [
     gender: "Tratamento Capilar",
     category: "selfcare",
     priceUSD: 18,
-    image: "https://epocacosmeticos.vteximg.com.br/arquivos/ids/2363407-450-450/8809964311694--2.jpg?v=639166180863930000"
+    image: "https://www.lilyeveus.com/cdn/shop/files/Scalpturn_ampoule_v2.jpg?v=1797236589&width=1440"
   },
   {
     name: "Scalp Turn Cica PDRN Deep Clean 500ml",
@@ -4366,7 +4366,7 @@ export const products = [
     gender: "Shampoo",
     category: "selfcare",
     priceUSD: 36,
-    image: "https://m.media-amazon.com/images/I/51YFUIEZ+XL._SX466_.jpg"
+    image: "https://www.lilyeveus.com/cdn/shop/files/01___ver2.jpg?v=1796978227&width=1440"
   },
   {
     name: "Age-R Booster Cleanser Devic Head",
