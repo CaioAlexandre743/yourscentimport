@@ -4057,6 +4057,22 @@ export const products = [
     image: "https://http2.mlstatic.com/D_NQ_NP_2X_715955-MLA110949643611_042026-F.webp"
   },
   {
+    name: "Azelaico 10% Calmante Acne Dia Noite 30ml",
+    brand: "Anua",
+    gender: "Sérum Facial",
+    category: "selfcare",
+    priceUSD: 29,
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_723105-MLA82275661497_022025-F.webp"
+  },
+  {
+    name: "Niacinamide 10 Txa 4% 30ml",
+    brand: "Anua",
+    gender: "Sérum Facial",
+    category: "selfcare",
+    priceUSD: 26,
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_941925-MLB116132911365_082026-F-anua-niacinamide-10-txa-4--serum-facial-30ml.webp"
+  },
+  {
     name: "Heartleaf 70% Calmante Intenso 50ml",
     brand: "Anua",
     gender: "Creme Facial",
@@ -4073,20 +4089,12 @@ export const products = [
     image: "https://http2.mlstatic.com/D_NQ_NP_2X_817833-CBT111448957383_052026-F.webp"
   },
   {
-    name: "Azelaico 10% Calmante Acne Dia Noite 30ml",
+    name: "Heartleaf Pore Control Cleansing Oil 200ml",
     brand: "Anua",
-    gender: "Sérum Facial",
+    gender: "Limpeza Facial",
     category: "selfcare",
-    priceUSD: 29,
-    image: "https://http2.mlstatic.com/D_NQ_NP_2X_723105-MLA82275661497_022025-F.webp"
-  },
-  {
-    name: "Niacinamide 10 Txa 4% 30ml",
-    brand: "Anua",
-    gender: "Sérum Facial",
-    category: "selfcare",
-    priceUSD: 26,
-    image: "https://http2.mlstatic.com/D_NQ_NP_2X_941925-MLB116132911365_082026-F-anua-niacinamide-10-txa-4--serum-facial-30ml.webp"
+    priceUSD: 18,
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_702622-MLA106228998212_022026-F.webp"
   },
   {
     name: "Relief Sun Rice + Probiotics SPF50+ Pa++++ 50ml",
@@ -4325,15 +4333,31 @@ export const products = [
     brand: "Lilyeve",
     gender: "Tratamento Capilar",
     category: "selfcare",
-    priceUSD: 30,
+    priceUSD: 24,
     image: "https://m.media-amazon.com/images/I/518v56fAvDL._AC_SY741_.jpg"
+  },
+  {
+    name: "Grow Turn Exosome Brush Ampoule Prime 100ml",
+    brand: "Lilyeve",
+    gender: "Tratamento Capilar",
+    category: "selfcare",
+    priceUSD: 25,
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_741728-MLB117469506427_092026-F-serum-capilar-lilyeve-grow-turn-exosome-prime-antiqueda.webp"
+  },
+  {
+    name: "Grow Turn Pink Collagen Capsule Ampoule 100ml",
+    brand: "Lilyeve",
+    gender: "Tratamento Capilar",
+    category: "selfcare",
+    priceUSD: 30,
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_938112-MLB118957162101_102026-F.webp"
   },
   {
     name: "Scalp Turn Cica PDRN Brush Ampoule 100ml",
     brand: "Lilyeve",
     gender: "Tratamento Capilar",
     category: "selfcare",
-    priceUSD: 31,
+    priceUSD: 20,
     image: "https://epocacosmeticos.vteximg.com.br/arquivos/ids/2363407-450-450/8809964311694--2.jpg?v=639166180863930000"
   },
   {
